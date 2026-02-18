@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Disallow internal or system files (optional, standard practice)
+Disallow: /cgi-bin/
+Disallow: /private/
+
+# Sitemap Location
+Sitemap: https://stappliancescare.co.za/sitemap.xml

@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  /* --- REVISED TECH PALETTE (Royal & Fresh) --- */
+  --color-neon-blue: #0066FF;      /* Electric Blue Highlight */
+  
+  /* CORE BACKGROUND: Royal Navy (Not Black) */
+  --color-deep-blue: #002855;      /* Rich Royal Blue */
+  --color-royal-blue: #003366;     /* Slightly lighter for Headers/Footers */
+  
+  --color-neon-green: #00FF94;     /* Cyber Green (Text/Icons) */
+  --color-tech-green: #10B981;     /* Standard Green */
+  --color-soft-green: #f0fdf4;     /* Very Light Green for readable backgrounds */
+  
+  --font-sans: "Inter", sans-serif;
+
+  /* 1. AGGRESSIVE BACKGROUND ANIMATION (Kept as requested) */
+  --animate-aggressive-pulse: aggressive-flow 6s infinite alternate;
+  @keyframes aggressive-flow {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+  }
+
+  /* 2. INFINITE SLIDER ANIMATION */
+  --animate-scroll: scroll 25s linear infinite;
+  @keyframes scroll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-100%); }
+  }
+  
+  /* 3. FLOATING WHATSAPP */
+  --animate-float: float 3s ease-in-out infinite;
+  @keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+  }
+}
+
+/* GLOBAL STYLES */
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* CUSTOM UTILITIES */
+.bg-royal-gradient {
+  background: linear-gradient(135deg, var(--color-royal-blue) 0%, var(--color-deep-blue) 100%);
+}
+
+.aggressive-blue-bg {
+  /* Updated to use Royal Blues instead of Black */
+  background: linear-gradient(90deg, #002855, #0044cc, #002855);
+  background-size: 200% 200%;
+  animation: var(--animate-aggressive-pulse);
+}
